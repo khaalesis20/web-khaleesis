@@ -57,6 +57,62 @@
     content: none !important;
     background: none !important;
 }
+    
+.captain-section {
+  padding: 90px 0;
+  background: var(--paper);
+  text-align: center;
+}
+
+.captain-content h2 {
+  font: 900 clamp(42px, 6vw, 65px)/1
+       "Barlow Condensed";
+  color: var(--ink);
+  margin: 15px 0 40px;
+  text-transform: uppercase;
+}
+
+.captain-content h2 span {
+  color: var(--green);
+}
+
+.captain-card {
+  position: relative;
+  width: min(100%, 430px);
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--blue);
+  box-shadow: 0 15px 40px rgba(0,0,0,.15);
+}
+
+.captain-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.captain-label {
+  padding: 22px;
+  background: var(--blue);
+  color: white;
+  text-align: left;
+}
+
+.captain-label span {
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.captain-label h3 {
+  font: 800 30px "Barlow Condensed";
+  margin: 5px 0 0;
+  text-transform: uppercase;
+}
+
   </style>
 </head>
 <body>
@@ -101,6 +157,21 @@
         </div>
       </div>
     </section>
+
+<section class="captain-section">
+  <div class="wrap captain-content">
+    <div class="kicker">KHALEESIS 2.0</div>
+    <h2>NUESTRA <span>CAPITANA.</span></h2>
+
+    <div class="captain-card">
+      <img src="assets/capitana.png" alt="Capitana de Khaleesis 2.0">
+      <div class="captain-label">
+        <span>CAPITANA</span>
+        <h3>Khaleesis 2.0</h3>
+      </div>
+    </div>
+  </div>
+</section>
 
     <section class="section dark" id="filosofia">
       <div class="wrap">
