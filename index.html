@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b55">
+  <meta name="description" content="Khaleesis 2.0 — equipo de pádel. Partidos, equipo y novedades.">
+  <title>Khaleesis 2.0 | Pádel team</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#69ad27;--green2:#8acb42;--blue:#123d7d;--ink:#0c1e39;--paper:#f5f7f1;--muted:#66748a}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topline{height:7px;background:linear-gradient(90deg,var(--green) 0 42%,var(--blue) 42% 100%)}
+    header{position:sticky;top:0;z-index:20;background:rgba(245,247,241,.92);backdrop-filter:blur(14px);border-bottom:1px solid #dfe6d8}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:-.7px}.brand img{width:53px;height:53px;object-fit:contain}.brand span{font-family:"Barlow Condensed";font-size:27px;text-transform:uppercase;color:var(--blue)}.brand b{color:var(--green)}
+    nav{display:flex;gap:30px;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:1px}nav a{transition:.2s}nav a:hover{color:var(--green)}
+    .nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 20px;border-radius:4px;background:var(--green);color:white;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:1.2px;transition:.2s;border:0;cursor:pointer}.nav-cta:hover,.button:hover{background:var(--blue);transform:translateY(-2px)}
+    .menu{display:none;background:none;border:0;font-size:26px;color:var(--blue)}
+    .hero{position:relative;overflow:hidden;background:var(--blue);color:white;min-height:630px;display:flex;align-items:center}
+    .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 48%,rgba(105,173,39,.2),transparent 30%),linear-gradient(120deg,#0b2448,#123d7d 68%,#0b2d5b)}
+    .hero:after{content:"";position:absolute;right:-130px;top:-180px;width:620px;height:620px;border:2px solid rgba(255,255,255,.11);border-radius:50%;box-shadow:0 0 0 35px rgba(255,255,255,.025),0 0 0 80px rgba(255,255,255,.02)}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;padding:85px 0}
+    .eyebrow{display:flex;align-items:center;gap:10px;color:var(--green2);font-weight:900;text-transform:uppercase;letter-spacing:3px;font-size:11px}.eyebrow:before{content:"";width:30px;height:2px;background:var(--green2)}
+    h1,h2,h3,p{margin-top:0}.hero h1{font:900 clamp(65px,9vw,116px)/.82 "Barlow Condensed",sans-serif;letter-spacing:-2px;text-transform:uppercase;margin:25px 0}.hero h1 span{display:block;color:var(--green2)}.hero-copy{max-width:470px;color:#d4deed;line-height:1.75;font-size:15px;margin-bottom:30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.button.outline{background:transparent;border:1px solid rgba(255,255,255,.4)}.button.outline:hover{background:white;color:var(--blue)}
+    .hero-mark{position:relative;display:grid;place-items:center;min-height:390px}.hero-mark .ring{position:absolute;width:min(390px,85vw);aspect-ratio:1;border:1px solid rgba(255,255,255,.22);border-radius:50%;box-shadow:0 0 0 20px rgba(255,255,255,.025),0 0 0 55px rgba(255,255,255,.02)}.hero-mark img{position:relative;width:min(330px,75vw);filter:drop-shadow(0 22px 28px rgba(0,0,0,.2));border-radius:50%;mix-blend-mode:screen}
+    .scrollword{overflow:hidden;background:var(--green);color:var(--blue);padding:13px 0;white-space:nowrap}.ticker{display:flex;width:max-content;animation:move 27s linear infinite;font:800 30px "Barlow Condensed";letter-spacing:2px;text-transform:uppercase}.ticker span{padding:0 25px}.ticker i{font-style:normal;color:white}@keyframes move{to{transform:translateX(-50%)}}
+    .section{padding:94px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:38px}.kicker{color:var(--green);font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:3px;margin-bottom:12px}.section h2{font:900 clamp(43px,6vw,67px)/.9 "Barlow Condensed";text-transform:uppercase;letter-spacing:-1px;margin:0}.section h2 span{color:var(--green)}.section-intro{max-width:390px;color:var(--muted);font-size:14px;line-height:1.7;margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.court{min-height:390px;background:var(--blue);position:relative;overflow:hidden;display:grid;place-items:center;border-radius:5px}.court:before{content:"";position:absolute;inset:25px;border:2px solid rgba(255,255,255,.6)}.court:after{content:"";position:absolute;width:2px;height:100%;background:rgba(255,255,255,.5)}.court-lines{position:absolute;inset:25px;display:grid;grid-template-columns:1fr 1fr}.court-lines:before,.court-lines:after{content:"";border:2px solid rgba(255,255,255,.5)}.ball{width:110px;height:110px;background:var(--green2);border-radius:50%;position:relative;z-index:2;box-shadow:0 15px 40px #071a37}.ball:before,.ball:after{content:"";position:absolute;width:2px;height:80px;background:white;top:15px;left:34px;transform:rotate(25deg);border-radius:100%}.ball:after{left:72px;transform:rotate(25deg)}
+    .about-copy p{color:var(--muted);line-height:1.85;font-size:15px}.values{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:27px}.value{border-top:3px solid var(--green);padding-top:13px}.value b{display:block;font:800 25px "Barlow Condensed";text-transform:uppercase;color:var(--blue)}.value small{color:var(--muted);font-size:12px}
+    .dark{background:#0d2343;color:white}.dark .section-intro{color:#aab8ca}.dark .kicker{color:var(--green2)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#142f55;border:1px solid rgba(255,255,255,.1);padding:27px;min-height:220px;position:relative;overflow:hidden}.card:after{content:attr(data-no);position:absolute;right:10px;bottom:-38px;font:900 145px "Barlow Condensed";color:rgba(255,255,255,.045)}.card-icon{width:42px;height:42px;display:grid;place-items:center;background:var(--green);color:var(--blue);font-size:20px;margin-bottom:25px;border-radius:50%}.card h3{font:800 28px "Barlow Condensed";text-transform:uppercase;margin-bottom:9px}.card p{color:#b7c5d8;font-size:13px;line-height:1.7;margin:0;max-width:270px}
+    .matches{display:grid;grid-template-columns:1fr 1fr;gap:18px}.match{padding:24px;border:1px solid #dce4d6;background:white;display:flex;align-items:center;justify-content:space-between;gap:15px}.match-label{font-size:10px;color:var(--green);font-weight:900;letter-spacing:2px;text-transform:uppercase}.match h3{font:800 25px "Barlow Condensed";text-transform:uppercase;margin:7px 0 3px}.match p{font-size:12px;color:var(--muted);margin:0}.match-tag{font-size:10px;font-weight:900;color:var(--blue);background:#edf3e6;padding:9px 11px;text-align:center;min-width:80px}
+    .join{background:var(--green);color:var(--blue);padding:65px 0}.join-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.join h2{font:900 clamp(42px,6vw,67px)/.9 "Barlow Condensed";text-transform:uppercase;margin:0}.join p{margin:12px 0 0;font-size:14px}.join .button{background:var(--blue);color:white;white-space:nowrap}.join .button:hover{background:white;color:var(--blue)}
+    footer{background:#091a33;color:white;padding:40px 0}.foot{display:flex;align-items:center;justify-content:space-between;gap:25px}.foot-brand{display:flex;align-items:center;gap:12px}.foot-brand img{width:55px;height:55px;object-fit:contain}.foot-brand strong{font:800 25px "Barlow Condensed";text-transform:uppercase}.foot-brand small{display:block;color:#9eafc5;font-size:10px;letter-spacing:2px}.foot-note{font-size:11px;color:#9eafc5;text-align:right}
+    @media(max-width:800px){nav{display:none;position:absolute;top:78px;left:0;right:0;padding:20px 25px 25px;background:var(--paper);flex-direction:column;gap:18px;border-bottom:1px solid #dfe6d8}.nav.open nav{display:flex}.nav-cta{display:none}.menu{display:block}.hero-grid{grid-template-columns:1fr;text-align:center;padding:65px 0 75px}.hero .eyebrow{justify-content:center}.hero-copy{margin-left:auto;margin-right:auto}.hero-actions{justify-content:center}.hero-mark{min-height:280px}.hero-mark .ring{width:270px}.hero-mark img{width:230px}.about-grid{grid-template-columns:1fr;gap:35px}.court{min-height:290px}.cards{grid-template-columns:1fr}.matches{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.join-inner{align-items:flex-start;flex-direction:column}.foot{align-items:flex-start;flex-direction:column}.foot-note{text-align:left}}
+    @media(max-width:430px){.wrap{width:min(100% - 30px,1160px)}.hero h1{font-size:66px}.section{padding:70px 0}.values{gap:13px}.match{padding:18px}.brand span{font-size:24px}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap nav" id="nav">
+      <a class="brand" href="#inicio"><img src="assets/logo-khaleesis.webp" alt="Escudo Khaleesis 2.0"><span>Khaleesis <b>2.0</b></span></a>
+      <nav aria-label="Navegación principal"><a href="#equipo">El equipo</a><a href="#filosofia">Filosofía</a><a href="#partidos">Partidos</a><a href="#contacto">Contacto</a></nav>
+      <a class="nav-cta" href="#contacto">Únete al juego ↗</a>
+      <button class="menu" aria-label="Abrir menú" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Más que un equipo · Somos Khaleesis</div>
+          <h1>El juego<br> <span>es nuestro.</span></h1>
+          <p class="hero-copy">Competimos, disfrutamos y dejamos huella en cada punto. Bienvenido a la pista de Khaleesis 2.0.</p>
+          <div class="hero-actions"><a class="button" href="#equipo">Conoce al equipo <span>↗</span></a><a class="button outline" href="#partidos">Ver actividad</a></div>
+        </div>
+        <div class="hero-mark"><div class="ring"></div><img src="assets/logo-khaleesis.webp" alt="Logotipo de Khaleesis 2.0"></div>
+      </div>
+    </section>
+
+    <div class="scrollword" aria-label="Khaleesis 2.0, pádel, equipo, pasión">
+      <div class="ticker"><span>KHALEESIS 2.0</span><i>✳</i><span>PADEL TEAM</span><i>✳</i><span>UN PUNTO MÁS</span><i>✳</i><span>KHALEESIS 2.0</span><i>✳</i><span>PADEL TEAM</span><i>✳</i><span>UN PUNTO MÁS</span><i>✳</i></div>
+    </div>
+
+    <section class="section" id="equipo">
+      <div class="wrap about-grid">
+        <div class="court"><div class="court-lines"></div><div class="ball"></div></div>
+        <div class="about-copy">
+          <div class="kicker">Nuestra identidad</div>
+          <h2>La pista es<br><span>nuestro territorio.</span></h2>
+          <p>Khaleesis 2.0 es un equipo que vive el pádel con intensidad. Cada partido es una oportunidad para mejorar, competir juntos y, sobre todo, pasarlo bien.</p>
+          <p>Un mismo escudo, una misma energía y muchas ganas de seguir sumando puntos.</p>
+          <div class="values"><div class="value"><b>Actitud</b><small>Hasta la última bola.</small></div><div class="value"><b>Equipo</b><small>Juntos en cada punto.</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" id="filosofia">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">ADN KHALEESIS</div><h2>Esto va de <span>jugar.</span></h2></div><p class="section-intro">No se trata solo de ganar. Se trata de competir con cabeza, confiar en quien tienes al lado y disfrutar cada partido.</p></div>
+        <div class="cards">
+          <article class="card" data-no="01"><div class="card-icon">⚡</div><h3>Energía</h3><p>Salimos a la pista con intensidad, ilusión y ganas de luchar cada bola.</p></article>
+          <article class="card" data-no="02"><div class="card-icon">◈</div><h3>Compromiso</h3><p>Nos apoyamos dentro y fuera de la pista. El equipo siempre suma.</p></article>
+          <article class="card" data-no="03"><div class="card-icon">✦</div><h3>Pasión</h3><p>Amamos el pádel, los buenos puntos y los momentos que deja cada encuentro.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="partidos">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">En la agenda</div><h2>Próximos <span>partidos.</span></h2></div><p class="section-intro">Aquí podrás publicar los próximos enfrentamientos, horarios y resultados del equipo.</p></div>
+        <div class="matches">
+          <article class="match"><div><div class="match-label">Próximo enfrentamiento</div><h3>Khaleesis 2.0 vs. Rival</h3><p>Fecha y hora por confirmar · Pista por confirmar</p></div><div class="match-tag">PRÓXIMO</div></article>
+          <article class="match"><div><div class="match-label">Último resultado</div><h3>¡A por el siguiente!</h3><p>Publica aquí el resultado del último encuentro.</p></div><div class="match-tag">RESULTADO</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="join" id="contacto"><div class="wrap join-inner"><div><h2>Nos vemos<br>en la pista.</h2><p>Esto es Khaleesis 2.0. Esto acaba de empezar.</p></div><a class="button" href="mailto:hola@khaleesis20.es">Contactar con el equipo ↗</a></div></section>
+  </main>
+
+  <footer><div class="wrap foot"><div class="foot-brand"><img src="assets/logo-khaleesis.webp" alt=""><div><strong>Khaleesis 2.0</strong><small>PADEL TEAM · JUNTOS EN LA PISTA</small></div></div><div class="foot-note">© <span id="year"></span> Khaleesis 2.0 · Todos los derechos reservados.</div></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));</script>
+</body>
+</html>
